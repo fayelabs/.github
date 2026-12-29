@@ -1,3 +1,1 @@
-# fayelabs
-
 A small personal lab for side projects and self-hosted experiments.
